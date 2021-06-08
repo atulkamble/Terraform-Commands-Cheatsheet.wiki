@@ -1,0 +1,3 @@
+- HashiCorp Terraform 1.0 General Availability
+- HashiCorp Delivers Terraform 1.0 Milestone Release for Multi-Cloud Provisioning Product with 100 Million Downloads and Over 5,000 Ecosystem Add-Ons
+- Scalability, Interoperability, Stability Guarantees, and New Terraform Cloud Workflow and Partner Enhancements Designed to Accelerate Cloud Infrastructure Automation
